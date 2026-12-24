@@ -738,7 +738,7 @@
     {grp:"Prova e fechamento"},
     {key:"depoimento", label:"Depoimento (texto real)", type:"area"},
     {key:"depoAutor", label:"Autor do depoimento", type:"text"},
-    {key:"cta", label:"Link do botão “Quero avançar” (opcional)", type:"text", hint:"Cole seu WhatsApp ou Instagram. Vazio = botão navega na proposta."},
+    {key:"cta", label:"Link do botão “Quero avançar” (opcional)", type:"text", hint:"https://wa.me/5521973502948"},
     {grp:"Link para enviar"},
     {key:"base", label:"Link público desta página (opcional)", type:"text", hint:"Cole o link público que o Muse te deu ao compartilhar. O link final sai completo."}
   ];
@@ -810,7 +810,7 @@
         a.href=state.cta; a.target="_blank"; a.rel="noopener"; a.removeAttribute("data-goto");
         if(id==="ctaBtn") a.firstChild.textContent="Quero avançar ";
       } else {
-        a.href="#"; a.removeAttribute("target");
+        a.href="https://wa.me/5521973502948"; a.removeAttribute("target");
         a.setAttribute("data-goto", id==="ctaBtn" ? "investimento" : "proposta");
         if(id==="ctaBtn") a.firstChild.textContent="Ver o investimento ";
       }
